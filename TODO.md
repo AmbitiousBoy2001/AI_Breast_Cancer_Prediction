@@ -1,0 +1,3 @@
+- [x] Add proxy to vite.config.js to route /api to http://localhost:5000
+- [x] Update fetch URL in App.jsx from "http://localhost:5000/predict" to "/api/predict"
+- [x] Improve error handling in backend for SVM algorithm since it's not properly implemented
